@@ -1,0 +1,13 @@
+com\hosni\equipes\entities\JoueurProjection.class
+com\hosni\equipes\security\SecParams.class
+com\hosni\equipes\entities\Equipe.class
+com\hosni\equipes\restcontrollers\JoueurRESTController.class
+com\hosni\equipes\service\JoueurServiceImpl.class
+com\hosni\equipes\repos\EquipeRepository.class
+com\hosni\equipes\security\SecurityConfig$1.class
+com\hosni\equipes\entities\Joueur.class
+com\hosni\equipes\security\JWTAuthorizationFilter.class
+com\hosni\equipes\service\JoueurService.class
+com\hosni\equipes\security\SecurityConfig.class
+com\hosni\equipes\EquipesApplication.class
+com\hosni\equipes\repos\JoueurRepository.class
